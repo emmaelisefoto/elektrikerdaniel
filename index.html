@@ -21,8 +21,8 @@
    PICTURE: profilkort med initialer (byttes til foto) og nøgletal.
    COLOUR and TYPE: hvid, grafit og én dyb blå. Inter i hele siden.
    LAYOUT: smal topbar, hero med navn og profilkort, sektioner i et roligt gitter, mørk kontaktsektion. */
-:root{color-scheme:light dark;--bg:light-dark(#b8bec7,#0f1115);--soft:light-dark(#a9b0ba,#161a20);--ink:light-dark(#111418,#e9ebee);--mute:light-dark(#384049,#a3a9b1);--line:light-dark(#959daa,#262b33);--acc:light-dark(#123c8f,#6f9bf0);--acc-ink:#ffffff}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#131a25;--soft:#18212f;--ink:#e8ecf1;--mute:#a1abb8;--line:#2a3445;--acc:#8fb1f5;--acc-ink:#0d1117}
+
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -48,9 +48,9 @@ a{color:inherit}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,20px);max-width:calc(1120px + 10vw)}
 .brand{text-decoration:none;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
 .brand i{width:30px;height:30px;border-radius:4px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:700}
-.nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:4px;flex-wrap:wrap;border:1px solid #959daa;border-radius:6px;background:#eef0f3}
-.nav ul a{text-decoration:none;color:#3a4149;font-weight:500;font-size:15px;padding:7px 14px;display:inline-block;border-radius:4px;transition:background .15s,color .15s}
-.nav ul a:hover{color:#111418;background:#dde1e6}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:4px;flex-wrap:wrap;border:1px solid #2a3445;border-radius:6px;background:#1b2433}
+.nav ul a{text-decoration:none;color:#c3cbd6;font-weight:500;font-size:15px;padding:7px 14px;display:inline-block;border-radius:4px;transition:background .15s,color .15s}
+.nav ul a:hover{color:#fff;background:#273246}
 @media(max-width:720px){.nav ul{display:none}}
 </style>
 <nav class="nav" aria-label="Hovedmenu">
@@ -66,7 +66,7 @@ a{color:inherit}
 </nav>
 
 <style>
-.hero{position:relative;background:#0d1117;color:#eef1f4;overflow:hidden;padding-block:clamp(72px,10vw,140px)}
+.hero{position:relative;background:#0d1117;border-bottom:1px solid #2a3445;color:#eef1f4;overflow:hidden;padding-block:clamp(72px,10vw,140px)}
 .hero .bgplan{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d1117 0%,rgba(13,17,23,.92) 38%,rgba(13,17,23,.55) 70%,rgba(13,17,23,.35) 100%),radial-gradient(70% 90% at 85% 20%,rgba(64,120,220,.22),transparent 60%);pointer-events:none}
 .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(32px,6vw,88px);align-items:center}
@@ -198,7 +198,7 @@ a{color:inherit}
 </section>
 
 <style>
-.contact{background:#111418;color:#e9ebee}
+.contact{background:#0d1117;color:#e9ebee}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,6vw,88px);align-items:center}
 .contact .kicker{color:#8fb1f5}
 .contact .lead{color:#a3a9b1}
